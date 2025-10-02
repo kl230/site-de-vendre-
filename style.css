@@ -1,0 +1,100 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url('&.jpg') no-repeat fixed center/cover;
+}
+
+.card {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.card-title {
+    color: #333333;
+    font-weight: 600;
+}
+
+.btn {
+    border-radius: 0.25rem;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.2rem rgba(228, 213, 199, 0.25);
+}
+
+.alert {
+    border-radius: 0.25rem;
+}
+
+.table th {
+    border-top: none;
+    font-weight: 600;
+}
+
+.modal-content {
+    border-radius: 0.5rem;
+}
+.image{
+            width: 50px;
+            height: 50px;
+            border-radius: 10rem;
+            margin-right: 10px;
+        }
+.modal-header {
+    border-bottom: 1px solid #dee2e6;
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+}
+
+.modal-footer {
+    border-top: 1px solid grey;
+    border-bottom-left-radius: 0.5rem;
+    border-bottom-right-radius: 0.5rem;
+}
+
+.navbar-dark.bg-dark {
+    background-color: #e5d1c3 !important;
+}
+
+.btn-primary {
+    background-color: #e5d1c3; 
+    border-color: #e5d1c3;
+}
+
+.btn-primary:hover {
+    background-color: #e28bbf;
+    border-color: #e28bbf;
+}
+
+.btn-warning {
+    background-color: #E91E63;
+    border-color: #E91E63;
+}
+
+.btn-warning:hover {
+    background-color: #C2185B;
+    border-color: #C2185B;
+}
+
+.btn-success {
+    background-color: #795548; 
+    border-color: #795548;
+}
+
+.btn-success:hover {
+    background-color: #5D4037; 
+    border-color: #5D4037;
+}
+
+.card-header {
+    background-color: grey; 
+    color: #e5d1c3;
+}
+
+.alert-info {
+    background-color: #F8BBD0; 
+    border-color: #E91E63; 
+    color: #880E4F; 
+}
